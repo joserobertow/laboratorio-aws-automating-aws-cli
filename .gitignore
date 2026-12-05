@@ -1,0 +1,19 @@
+# AWS / credenciais - nunca versionar
+.aws/
+*.pem
+*.key
+*.ppk
+.env
+.env.*
+credentials
+
+# Dados locais de laboratório
+*.csv
+*.tsv
+*.log
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
