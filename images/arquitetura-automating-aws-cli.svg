@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Arquitetura de automação AWS com Session Manager, CLI e SDK">
+  <defs>
+    <style>
+      .title{font:700 28px Arial,sans-serif;fill:#1f2937}
+      .sub{font:14px Arial,sans-serif;fill:#4b5563}
+      .label{font:700 15px Arial,sans-serif;fill:#1f2937}
+      .small{font:12px Arial,sans-serif;fill:#374151}
+      .tiny{font:11px Arial,sans-serif;fill:#4b5563}
+      .box{fill:#ffffff;stroke:#9ca3af;stroke-width:1.5;rx:12;ry:12}
+      .user{fill:#eff6ff;stroke:#3b82f6;stroke-width:2;rx:12;ry:12}
+      .ssm{fill:#ecfdf5;stroke:#10b981;stroke-width:2;rx:12;ry:12}
+      .ec2{fill:#fff7ed;stroke:#f59e0b;stroke-width:2;rx:12;ry:12}
+      .svc{fill:#f5f3ff;stroke:#8b5cf6;stroke-width:2;rx:12;ry:12}
+      .s3{fill:#ecfeff;stroke:#06b6d4;stroke-width:2;rx:12;ry:12}
+      .iam{fill:#fef2f2;stroke:#ef4444;stroke-width:2;rx:12;ry:12}
+      .panel{fill:#f8fafc;stroke:#cbd5e1;stroke-width:1.5;rx:12;ry:12}
+      .a{stroke:#4b5563;stroke-width:2.2;fill:none;marker-end:url(#m))}
+      .ab{stroke:#2563eb;stroke-width:2.2;fill:none;marker-end:url(#mb))}
+      .ag{stroke:#059669;stroke-width:2.2;fill:none;marker-end:url(#mg))}
+      .ao{stroke:#d97706;stroke-width:2.2;fill:none;marker-end:url(#mo))}
+      .ap{stroke:#7c3aed;stroke-width:2;fill:none;marker-end:url(#mp))}
+      .ar{stroke:#dc2626;stroke-width:2;stroke-dasharray:6 4;fill:none;marker-end:url(#mr))}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#4b5563"/></marker>
+    <marker id="mb" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#2563eb"/></marker>
+    <marker id="mg" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#059669"/></marker>
+    <marker id="mo" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#d97706"/></marker>
+    <marker id="mp" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#7c3aed"/></marker>
+    <marker id="mr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#dc2626"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  <text x="640" y="44" text-anchor="middle" class="title">Automação de serviços AWS com Scripting e AWS CLI</text>
+  <text x="640" y="70" text-anchor="middle" class="sub">Acesso seguro via Session Manager + operações com CLI/SDK (boto3) usando IAM Role</text>
+
+  <!-- User/Admin -->
+  <rect x="60" y="170" width="180" height="130" class="user"/>
+  <text x="150" y="210" text-anchor="middle" class="label">Operador / Admin</text>
+  <text x="150" y="235" text-anchor="middle" class="small">Console / Browser</text>
+  <text x="150" y="258" text-anchor="middle" class="tiny">inicia sessão</text>
+  <text x="150" y="278" text-anchor="middle" class="tiny">sem SSH público</text>
+
+  <!-- Session Manager -->
+  <rect x="320" y="170" width="200" height="130" class="ssm"/>
+  <text x="420" y="205" text-anchor="middle" class="label">AWS Systems</text>
+  <text x="420" y="225" text-anchor="middle" class="label">Manager</text>
+  <text x="420" y="250" text-anchor="middle" class="small">Session Manager</text>
+  <text x="420" y="272" text-anchor="middle" class="tiny">canal HTTPS</text>
+
+  <!-- EC2 -->
+  <rect x="600" y="140" width="280" height="210" class="ec2"/>
+  <text x="740" y="175" text-anchor="middle" class="label">Amazon EC2 (Linux)</text>
+  <text x="740" y="198" text-anchor="middle" class="small">Instância de automação</text>
+  <rect x="630" y="215" width="220" height="50" class="box"/>
+  <text x="740" y="236" text-anchor="middle" class="small">AWS CLI</text>
+  <text x="740" y="252" text-anchor="middle" class="tiny">comandos s3 / ec2 / cloudwatch</text>
+  <rect x="630" y="275" width="220" height="50" class="box"/>
+  <text x="740" y="296" text-anchor="middle" class="small">Scripts Python (boto3)</text>
+  <text x="740" y="312" text-anchor="middle" class="tiny">lógica, loops, rotação, tags</text>
+
+  <!-- IAM Role -->
+  <rect x="650" y="400" width="180" height="90" class="iam"/>
+  <text x="740" y="432" text-anchor="middle" class="label">IAM Role</text>
+  <text x="740" y="454" text-anchor="middle" class="small">credenciais temporárias</text>
+  <text x="740" y="474" text-anchor="middle" class="tiny">Instance Metadata</text>
+
+  <!-- Services -->
+  <rect x="980" y="110" width="220" height="95" class="s3"/>
+  <text x="1090" y="142" text-anchor="middle" class="label">Amazon S3</text>
+  <text x="1090" y="164" text-anchor="middle" class="small">Buckets / Objetos</text>
+  <text x="1090" y="184" text-anchor="middle" class="tiny">mb, cp, ls, sync</text>
+
+  <rect x="980" y="235" width="220" height="95" class="svc"/>
+  <text x="1090" y="267" text-anchor="middle" class="label">Amazon EBS / EC2</text>
+  <text x="1090" y="289" text-anchor="middle" class="small">Snapshots e Instâncias</text>
+  <text x="1090" y="309" text-anchor="middle" class="tiny">create-snapshot, tags, stop/terminate</text>
+
+  <rect x="980" y="360" width="220" height="95" class="svc"/>
+  <text x="1090" y="392" text-anchor="middle" class="label">Amazon CloudWatch</text>
+  <text x="1090" y="414" text-anchor="middle" class="small">Métricas personalizadas</text>
+  <text x="1090" y="434" text-anchor="middle" class="tiny">put-metric-data</text>
+
+  <!-- arrows -->
+  <path d="M240 235 L320 235" class="ab"/><text x="280" y="222" text-anchor="middle" class="tiny" fill="#2563eb">HTTPS</text>
+  <path d="M520 235 L600 235" class="ag"/><text x="560" y="222" text-anchor="middle" class="tiny" fill="#059669">sessão</text>
+
+  <path d="M740 350 L740 400" class="ar"/><text x="770" y="382" class="tiny" fill="#dc2626">credenciais</text>
+
+  <path d="M880 190 L980 160" class="ao"/><text x="930" y="162" text-anchor="middle" class="tiny" fill="#d97706">CLI/SDK</text>
+  <path d="M880 250 L980 280" class="ao"/>
+  <path d="M880 320 L980 400" class="ao"/>
+
+  <!-- bottom panel -->
+  <rect x="60" y="540" width="1140" height="130" class="panel"/>
+  <text x="90" y="572" class="label">Exemplos de automação realizados</text>
+  <text x="90" y="598" class="small">• Criar/listar/remover key pairs (Console, CLI, SDK) e limpar recursos de teste.</text>
+  <text x="90" y="620" class="small">• S3: criar bucket, copiar objetos e sincronizar diretório (<tspan font-family="Consolas,monospace">aws s3 sync</tspan>).</text>
+  <text x="90" y="642" class="small">• EBS: criar snapshots e rodar script de rotação (manter os mais recentes).  • EC2: "Stopinator" para stop/terminate por tag.</text>
+  <text x="90" y="664" class="small">• CloudWatch: publicar métrica personalizada com <tspan font-family="Consolas,monospace">put-metric-data</tspan>.</text>
+</svg>
